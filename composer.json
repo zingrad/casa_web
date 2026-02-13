@@ -1,0 +1,16 @@
+{
+    "name": "erick/casa_web",
+    "description": "Portal Imobiliario para venda e aluguel de imoveis",
+    "autoload": {
+        "psr-4": {
+             "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zingrad",
+            "email": "erick.isabelle@gmail.com"
+        }
+    ],
+    "require": {}
+}
