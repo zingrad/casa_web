@@ -41,6 +41,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    cursor: pointer;
 }
 
 .fundo {
@@ -68,3 +69,6 @@
     background-size: cover;
     background-attachment: fixed;
 }
+
+/* Panel */
+

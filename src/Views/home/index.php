@@ -8,7 +8,7 @@
                 </h2>
                 <span class="block text-center text-blue-50 text-2xl uppercase font-light mt-4">Oportunidade Casa Web</span>
                 <div class="text-center mt-6">
-                    <a href="#"
+                    <a href="index.php?controller=PainelController&metodo=index"
                         class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
                         Saiba Mais
                     </a>

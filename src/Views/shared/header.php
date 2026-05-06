@@ -1,5 +1,11 @@
+<?php 
+  if ($_GET) {
+   $controller = strtolower(str_replace("Controller"," ", $_GET['controller']));
+   $metodo = strtolower($_GET['metodo']);
+  }
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -28,7 +34,7 @@
     <!-- Logo -->
     <div class="flex items-center gap-2">
       <span class="text-2xl sm:text-3xl font-bold text-gray-800">
-        Casa<span class="text-blue-600">Web</span>
+       <a href="index.php?controller=BaseController&metodo=index"> Casa<span class="text-blue-600">Web</span></a>
       </span>
       <span class="text-sm sm:text-lg text-gray-500">
         Imobiliária
